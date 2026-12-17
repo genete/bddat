@@ -40,7 +40,7 @@ import re
 import zipfile
 from typing import Callable
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 logger = logging.getLogger(__name__)
 
